@@ -4,6 +4,7 @@ A small Arabic, right-to-left landing page collecting the websites and blog link
 
 ## Links
 
+- [Aether Global Radio](https://aether-global-radio-world-radio-web.vercel.app/)
 - [A81G on Vercel](https://a81g.vercel.app/)
 - [A81G on Netlify](https://a81g.netlify.app/)
 - [AR15M Blog](https://ar15m.blogspot.com/)
