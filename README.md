@@ -12,6 +12,6 @@ The repeated blog URL was included once. This repository provides a directory pa
 
 ## Publish with GitHub Pages
 
-The included GitHub Actions workflow publishes the `site/` directory to GitHub Pages on pushes to `main` and tries to enable Pages during deployment. If that is blocked by repository or organization policy, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, then run **Deploy static site to GitHub Pages** from the **Actions** tab. The published address will be `https://armd81g-prog.github.io/a81g-sites/` once deployment succeeds.
+The included GitHub Actions workflow publishes the `site/` directory to GitHub Pages on pushes to `main`. In the repository, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, then run **Deploy static site to GitHub Pages** from the **Actions** tab. The published address will be `https://armd81g-prog.github.io/a81g-sites/` once deployment succeeds.
 
 The page is static, has no third-party scripts or tracking, and uses a restrictive Content Security Policy. Keep account credentials and deployment secrets out of the repository.
